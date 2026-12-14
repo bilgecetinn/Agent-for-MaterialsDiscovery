@@ -1,0 +1,12 @@
+# ILLUSTRATIVE EXAMPLE DATA - NOT REAL MEASUREMENTS.
+# These numbers are made up to test the code. Replace them with real data:
+# create data/measurements.csv with the same columns (it is used automatically).
+formula,conductivity_S_cm
+Li0.33La0.56TiO3,1.0e-3
+Li0.5La0.5TiO3,4.0e-4
+Li0.2La0.6TiO3,1.5e-4
+Li0.34La0.55Ti0.98Al0.02O3,9.0e-4
+Li0.3La0.5Sr0.1TiO3,6.0e-4
+Li0.36La0.54Ti0.95Nb0.05O3,5.0e-4
+Li0.25La0.58TiO3,3.0e-4
+Li0.4La0.53TiO3,7.0e-4
