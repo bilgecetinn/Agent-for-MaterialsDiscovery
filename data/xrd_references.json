@@ -1,0 +1,20 @@
+{
+  "wavelength_A": 1.5406,
+  "tolerance_deg": 0.15,
+  "phases": [
+    {
+      "name": "perovskite (pseudo-cubic)",
+      "type": "cubic",
+      "a": 3.87,
+      "note": "Approximate pseudo-cubic cell of a Li-La-Ti-O perovskite. Check it against your literature."
+    },
+    {
+      "name": "rutile TiO2 (possible impurity)",
+      "type": "peaks",
+      "two_theta": [27.45, 36.09, 39.19, 41.23, 54.32, 56.64],
+      "intensity": [100, 50, 8, 25, 60, 20],
+      "hkl": ["110", "101", "200", "111", "211", "220"],
+      "note": "Approximate Cu K-alpha positions. Check them against a database card (COD or ICDD)."
+    }
+  ]
+}
