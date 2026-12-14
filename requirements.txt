@@ -1,0 +1,10 @@
+langgraph
+langchain-core
+langchain-ollama
+langchain-anthropic
+arxiv
+pypdf
+python-dotenv
+numpy
+scikit-learn
+scipy
